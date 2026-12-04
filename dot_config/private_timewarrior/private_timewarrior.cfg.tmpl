@@ -1,4 +1,6 @@
+{{ if eq .chezmoi.os "darwin" -}}
 import /opt/homebrew/share/doc/timew/holidays/holidays.it-IT
+{{ end -}}
 reports.summary.ids = yes
 reports.summary.annotations = yes
 
