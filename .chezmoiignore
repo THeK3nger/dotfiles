@@ -10,3 +10,16 @@ Library/Application Support/com.mitchellh.ghostty
 .config/ghostty
 Library/Application Support/com.mitchellh.ghostty
 {{ end }}
+
+# Niri / DankMaterialShell are Linux-only.
+{{ if ne .chezmoi.os "linux" }}
+.config/niri
+.config/dms
+.config/DankMaterialShell
+{{ end }}
+
+# Local niri backups and DMS-generated files (DMS rewrites these).
+.config/niri/config.kdl.*
+.config/niri/dms
+.config/dms/firefox.css
+.config/dms/.*
