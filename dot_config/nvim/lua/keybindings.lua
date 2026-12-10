@@ -34,7 +34,7 @@ map("n", "<leader>bd", ":bdelete<CR>", { desc = "Delete buffer" })
 map("t", "<leader><Esc>", "<C-\\><C-n>")
 
 -- Undotree
-map("n", "<leader>u", "<cmd>UndotreeToggle<CR>", { desc = "Undotree" })
+map("n", "<leader>u", "<cmd>packadd nvim.undotree<CR><cmd>Undotree<CR>", { desc = "Undotree" })
 
 -- Oil
 map("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
