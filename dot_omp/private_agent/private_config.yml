@@ -6,7 +6,7 @@ modelRoles:
   web: web/kagi
   smol: openai-codex/gpt-5.6-luna
   tiny: apple/on-device
-  default: openai-codex/gpt-6.1-sol:medium
+  default: openai-codex/gpt-6.2-sol:medium
   speech: local/phonon-31m
 dev:
   autoqaConsent: denied
